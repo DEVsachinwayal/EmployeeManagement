@@ -1,0 +1,12 @@
+# Ignore build folders
+/bin/
+/build/
+/target/
+
+# Ignore Eclipse config files
+/.classpath
+/.project
+/.settings/
+
+# Ignore JDBC driver
+/ojdbc8.jar
